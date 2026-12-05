@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+agent*_data.json
+tests/transcript.md
+tests/cards_transcript.md
+*.zip
+.DS_Store
+tests/transcript*.md
